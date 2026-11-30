@@ -1,0 +1,17 @@
+# Maven
+target/
+
+# NetBeans
+nbproject/private/
+nb-configuration.xml
+nbactions.xml
+
+# Compiled class files and logs
+*.class
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
